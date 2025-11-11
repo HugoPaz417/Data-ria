@@ -275,7 +275,7 @@ class VerificadorApp(QMainWindow):
             # 2. Obtener versión remota desde GitHub
             try:
                 # Leer el mismo archivo remoto para comparar versión
-                github_url = "https://raw.githubusercontent.com/HugoPaz417/Data-ria/main/version.json"
+                github_url = "https://raw.githubusercontent.com/HugoPaz417/Data-ria/master/version.json"
                 response = requests.get(github_url, timeout=5)
                 response.raise_for_status()
                 version_remota = response.json()
