@@ -1,0 +1,642 @@
+[
+  {
+    "id_tramite": "TE-20251021002600",
+    "tipo_tramite": "Testamentos y herencias",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T00:26:00.962095",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Testamentos y herencias generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "TE-20251021002607",
+    "tipo_tramite": "Testamentos y herencias",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T00:26:07.080465",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Testamentos y herencias generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "TR-20251021002612",
+    "tipo_tramite": "Trámites societarios y empresariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T00:26:12.068061",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Trámites societarios y empresariales generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "DE-20251021002621",
+    "tipo_tramite": "Declaraciones juramentadas",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T00:26:21.053569",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Declaraciones juramentadas generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "CE-20251021002628",
+    "tipo_tramite": "Certificación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T00:26:28.377315",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Certificación de documentos generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "CE-20251021002658",
+    "tipo_tramite": "Certificación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T00:26:58.633777",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Certificación de documentos generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "CE-20251021002711",
+    "tipo_tramite": "Certificación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T00:27:11.165915",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Certificación de documentos generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "PO-20251021012821",
+    "tipo_tramite": "Poderes notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:28:21.764442",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Poderes notariales generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "AC-20251021012829",
+    "tipo_tramite": "Actos de familia",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:28:29.850878",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Actos de familia generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "PO-20251021012839",
+    "tipo_tramite": "Poderes notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:28:39.848244",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Poderes notariales generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "DE-20251021012847",
+    "tipo_tramite": "Declaraciones juramentadas",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:28:47.846430",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Declaraciones juramentadas generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "CE-20251021012851",
+    "tipo_tramite": "Certificación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:28:51.983397",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Certificación de documentos generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "RE-20251021012856",
+    "tipo_tramite": "Reconocimiento de firmas",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:28:56.084227",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Reconocimiento de firmas generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "PO-20251021013250",
+    "tipo_tramite": "Poderes notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:32:50.738536",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Poderes notariales generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "CO-20251021013254",
+    "tipo_tramite": "Compraventa y donación de bienes inmuebles",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:32:54.720969",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Compraventa y donación de bienes inmuebles generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "AC-20251021013302",
+    "tipo_tramite": "Actos de familia",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:02.114396",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Actos de familia generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "CE-20251021013306",
+    "tipo_tramite": "Certificación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:06.069095",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Certificación de documentos generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "TE-20251021013308",
+    "tipo_tramite": "Testamentos y herencias",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:08.827560",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Testamentos y herencias generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "AC-20251021013311",
+    "tipo_tramite": "Actos de familia",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:11.628067",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Actos de familia generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "OT-20251021013316",
+    "tipo_tramite": "Otros actos notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:16.399874",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Otros actos notariales generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "TE-20251021013319",
+    "tipo_tramite": "Testamentos y herencias",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:19.342573",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Testamentos y herencias generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "CE-20251021013324",
+    "tipo_tramite": "Certificación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:24.681275",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Certificación de documentos generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "AU-20251021013327",
+    "tipo_tramite": "Autenticación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:27.028043",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Autenticación de documentos generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "RE-20251021013330",
+    "tipo_tramite": "Reconocimiento de firmas",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:30.610289",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Reconocimiento de firmas generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "TE-20251021013334",
+    "tipo_tramite": "Testamentos y herencias",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:34.637222",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Testamentos y herencias generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "PO-20251021013341",
+    "tipo_tramite": "Poderes notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:41.928114",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Poderes notariales generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "CO-20251021013346",
+    "tipo_tramite": "Compraventa y donación de bienes inmuebles",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:46.125714",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Compraventa y donación de bienes inmuebles generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "TR-20251021013349",
+    "tipo_tramite": "Trámites societarios y empresariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:49.620449",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Trámites societarios y empresariales generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "DE-20251021013353",
+    "tipo_tramite": "Declaraciones juramentadas",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:33:53.522273",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Declaraciones juramentadas generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "AC-20251021013449",
+    "tipo_tramite": "Actos de familia",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:34:49.126359",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Actos de familia generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "TR-20251021013646",
+    "tipo_tramite": "Trámites societarios y empresariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:36:46.706083",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Trámites societarios y empresariales generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "DE-20251021013650",
+    "tipo_tramite": "Declaraciones juramentadas",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:36:50.016499",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Declaraciones juramentadas generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "AC-20251021013653",
+    "tipo_tramite": "Actos de familia",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:36:53.221969",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Actos de familia generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "DE-20251021013909",
+    "tipo_tramite": "Declaraciones juramentadas",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:39:09.066813",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Declaraciones juramentadas generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "PO-20251021014342",
+    "tipo_tramite": "Poderes notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-21T01:43:42.964079",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Poderes notariales generado el 21/10/2025"
+  },
+  {
+    "id_tramite": "AU-20251025003339",
+    "tipo_tramite": "Autenticación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T00:33:39.314490",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Autenticación de documentos generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "PO-20251025010655",
+    "tipo_tramite": "Poderes notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:06:55.868911",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Poderes notariales generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "PO-20251025010710",
+    "tipo_tramite": "Poderes notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:07:10.287562",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Poderes notariales generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "PO-20251025010717",
+    "tipo_tramite": "Poderes notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:07:17.320965",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Poderes notariales generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "PO-20251025010756",
+    "tipo_tramite": "Poderes notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:07:56.435051",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Poderes notariales generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "PO-20251025011033",
+    "tipo_tramite": "Poderes notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:10:33.336659",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Poderes notariales generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "AU-20251025012137",
+    "tipo_tramite": "Autenticación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:21:37.230584",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Autenticación de documentos generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "AU-20251025014130",
+    "tipo_tramite": "Autenticación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:41:30.495834",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Autenticación de documentos generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "TR-20251025014230",
+    "tipo_tramite": "Trámites societarios y empresariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:42:30.077940",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Trámites societarios y empresariales generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "TE-20251025015258",
+    "tipo_tramite": "Testamentos y herencias",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:52:58.931132",
+    "clientes_involucrados": [
+      "1102889258"
+    ],
+    "descripcion_breve": "Trámite tipo Testamentos y herencias generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "TE-20251025015325",
+    "tipo_tramite": "Testamentos y herencias",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:53:25.913840",
+    "clientes_involucrados": [
+      "1102889258"
+    ],
+    "descripcion_breve": "Trámite tipo Testamentos y herencias generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "PO-20251025015341",
+    "tipo_tramite": "Poderes notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:53:41.031240",
+    "clientes_involucrados": [
+      "1102889258"
+    ],
+    "descripcion_breve": "Trámite tipo Poderes notariales generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "CE-20251025015503",
+    "tipo_tramite": "Certificación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:55:03.233281",
+    "clientes_involucrados": [
+      "1102889258"
+    ],
+    "descripcion_breve": "Trámite tipo Certificación de documentos generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "RE-20251025015506",
+    "tipo_tramite": "Reconocimiento de firmas",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:55:06.431630",
+    "clientes_involucrados": [
+      "1102889258"
+    ],
+    "descripcion_breve": "Trámite tipo Reconocimiento de firmas generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "TE-20251025015508",
+    "tipo_tramite": "Testamentos y herencias",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:55:08.797679",
+    "clientes_involucrados": [
+      "1102889258"
+    ],
+    "descripcion_breve": "Trámite tipo Testamentos y herencias generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "PO-20251025015511",
+    "tipo_tramite": "Poderes notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:55:11.903890",
+    "clientes_involucrados": [
+      "1102889258"
+    ],
+    "descripcion_breve": "Trámite tipo Poderes notariales generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "CO-20251025015517",
+    "tipo_tramite": "Compraventa y donación de bienes inmuebles",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:55:17.172545",
+    "clientes_involucrados": [
+      "1102889258"
+    ],
+    "descripcion_breve": "Trámite tipo Compraventa y donación de bienes inmuebles generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "TR-20251025015521",
+    "tipo_tramite": "Trámites societarios y empresariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:55:21.766860",
+    "clientes_involucrados": [
+      "1102889258"
+    ],
+    "descripcion_breve": "Trámite tipo Trámites societarios y empresariales generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "DE-20251025015541",
+    "tipo_tramite": "Declaraciones juramentadas",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:55:41.924413",
+    "clientes_involucrados": [
+      "1102889258"
+    ],
+    "descripcion_breve": "Trámite tipo Declaraciones juramentadas generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "AC-20251025015555",
+    "tipo_tramite": "Actos de familia",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:55:55.457392",
+    "clientes_involucrados": [
+      "1102889258"
+    ],
+    "descripcion_breve": "Trámite tipo Actos de familia generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "OT-20251025015605",
+    "tipo_tramite": "Otros actos notariales",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T01:56:05.498821",
+    "clientes_involucrados": [
+      "1102889258"
+    ],
+    "descripcion_breve": "Trámite tipo Otros actos notariales generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "AU-20251025024512",
+    "tipo_tramite": "Autenticación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-10-25T02:45:12.137426",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Autenticación de documentos generado el 25/10/2025"
+  },
+  {
+    "id_tramite": "AU-20251110071225",
+    "tipo_tramite": "Autenticación de documentos",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-11-10T07:12:25.840389",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Autenticación de documentos generado el 10/11/2025"
+  },
+  {
+    "id_tramite": "DE-20251111035922",
+    "tipo_tramite": "Declaratoria de Propiedad Horizontal",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-11-11T03:59:22.448314",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Declaratoria de Propiedad Horizontal generado el 11/11/2025"
+  },
+  {
+    "id_tramite": "DE-20251111035928",
+    "tipo_tramite": "Declaratoria de Propiedad Horizontal",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-11-11T03:59:28.736060",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Declaratoria de Propiedad Horizontal generado el 11/11/2025"
+  },
+  {
+    "id_tramite": "DE-20251111035949",
+    "tipo_tramite": "Declaratoria de Propiedad Horizontal",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-11-11T03:59:49.482260",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Declaratoria de Propiedad Horizontal generado el 11/11/2025"
+  },
+  {
+    "id_tramite": "DE-20251111040006",
+    "tipo_tramite": "Declaratoria de Propiedad Horizontal",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-11-11T04:00:06.197028",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Declaratoria de Propiedad Horizontal generado el 11/11/2025"
+  },
+  {
+    "id_tramite": "AC-20251111040433",
+    "tipo_tramite": "Actos y Contratos con Cuantía Determinada",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-11-11T04:04:33.508014",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Actos y Contratos con Cuantía Determinada generado el 11/11/2025"
+  },
+  {
+    "id_tramite": "AC-20251111040755",
+    "tipo_tramite": "Actos y Contratos con Cuantía Determinada",
+    "estado": "En proceso",
+    "fecha_creacion": "2025-11-11T04:07:55.721772",
+    "clientes_involucrados": [
+      "1150353785"
+    ],
+    "descripcion_breve": "Trámite tipo Actos y Contratos con Cuantía Determinada generado el 11/11/2025"
+  }
+]
